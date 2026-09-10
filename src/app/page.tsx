@@ -1,69 +1,80 @@
-import Image from "next/image";
+import Hero from "@/components/Hero";
+import ImageTextRow from "@/components/ImageTextRow";
+import ProductGrid from "@/components/ProductGrid";
+import QuoteBlock from "@/components/QuoteBlock";
+import VideoSection from "@/components/VideoSection";
+import CtaBand from "@/components/CtaBand";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      <Hero
+        image="/images/hero-valentina-panettoni.jpg"
+        alt="Valentina con una produzione di panettoni artigianali a Il Forno dell'Angolo"
+        eyebrow="PANIFICIO & BAKERY"
+        title="Lavorazioni artigianali con maestria, impasti lievitati con pazienza."
+        subtitle="Consistenze perfette, profumi avvolgenti. Questa è la nostra colazione — e la nostra idea di panificio."
+      />
+
+      <ImageTextRow
+        image="/images/interior-tavoli.jpg"
+        alt="L'interno de Il Forno dell'Angolo, banco pasticceria e sala"
+        eyebrow="LA NOSTRA STORIA"
+        title="Da panificio a bakery"
+      >
+        <p>
+          Nasciamo come panificio, ma i nostri prodotti non avevano la
+          giusta visibilità. Nel 2021 abbiamo rinnovato, aggiungendo
+          l&apos;angolo bar: da lì è nata la bakery che siamo oggi, un luogo
+          dove pane, pasticceria e caffetteria condividono la stessa cura
+          artigianale.
+        </p>
+        <p>
+          Oltre trent&apos;anni di esperienza tra mani in pasta, studio
+          continuo e passione per l&apos;arte bianca guidano ogni gesto: dal
+          pane del mattino ai grandi lievitati, dalla pizza alla pala al
+          caffè, fino a granite e gelati fatti come si faceva una volta.
+        </p>
+      </ImageTextRow>
+
+      <ProductGrid />
+
+      <QuoteBlock
+        image="/images/process-formatura-collage.jpg"
+        alt="Lavorazione a mano dell'impasto per il pane"
+        eyebrow="IL NOSTRO MANIFESTO"
+        quote="Non usiamo scorciatoie, non usiamo lievito di birra, né semilavorati o additivi. La nostra è una scelta radicale: ogni singolo lievitato è realizzato esclusivamente con pasta madre viva."
+      />
+
+      <VideoSection eyebrow="DIETRO LE QUINTE" title="Un momento del nostro laboratorio">
+        <p>
+          Un piccolo sguardo su come nascono i nostri lievitati, tra impasti,
+          attesa e gesti ripetuti ogni giorno con la stessa cura.
+        </p>
+      </VideoSection>
+
+      <ImageTextRow
+        image="/images/team-valentina-salvatore.jpg"
+        alt="Valentina e Salvatore, Il Forno dell'Angolo"
+        reverse
+        eyebrow="CHI SIAMO"
+        title="Valentina e Salvatore"
+      >
+        <p>
+          Il nostro percorso nasce nel cuore della produzione artigianale,
+          dove la cura per le materie prime e il rispetto dei tempi
+          biologici sono una regola di vita, non una scelta. Oggi portiamo
+          questa filosofia in ogni prodotto che esce dal nostro forno.
+        </p>
+      </ImageTextRow>
+
+      <CtaBand
+        eyebrow="PRENOTAZIONI"
+        title="I grandi lievitati si prenotano"
+        subtitle="Realizzati in quantità limitata, nel rispetto dei tempi lenti della pasta madre. Ogni produzione viene sfornata ed evasa su prenotazione, per garantire la massima freschezza sulla tua tavola."
+        ctaLabel="CONTATTACI"
+        ctaHref="/contatti"
+      />
+    </>
   );
 }
