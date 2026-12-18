@@ -2,17 +2,19 @@ export default function VideoSection({
   eyebrow,
   title,
   children,
+  src = "/videos/laboratorio.mp4",
 }: {
   eyebrow?: string;
   title: string;
   children: React.ReactNode;
+  src?: string;
 }) {
   return (
     <section className="mx-auto max-w-7xl px-6 lg:px-10 py-20 lg:py-28">
       <div className="grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
         <div className="relative mx-auto w-full max-w-sm aspect-[9/16] overflow-hidden rounded-sm shadow-xl">
           <video
-            src="/videos/laboratorio.mp4"
+            src={src}
             autoPlay
             muted
             loop

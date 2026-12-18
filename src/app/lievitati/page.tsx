@@ -4,6 +4,7 @@ import ImageTextRow from "@/components/ImageTextRow";
 import QuoteBlock from "@/components/QuoteBlock";
 import Gallery from "@/components/Gallery";
 import CtaBand from "@/components/CtaBand";
+import VideoSection from "@/components/VideoSection";
 
 export const metadata: Metadata = {
   title: "Grandi Lievitati — Il Forno dell'Angolo",
@@ -83,6 +84,33 @@ export default function LievitatiPage() {
           { src: "/images/panettone-scaffale-2025.jpg", alt: "Panettoni artigianali appena sfornati" },
           { src: "/images/panettone-glassa-bianca.jpg", alt: "Panettone con glassa e codette" },
           { src: "/images/panettone-regalo-nastro.jpg", alt: "Panettoni confezionati con nastro rosso" },
+        ]}
+      />
+
+      <VideoSection
+        src="/videos/panettone.mp4"
+        eyebrow="MAESTRI IN FERMENTO"
+        title="Un grande panettone nasce molto prima di Natale"
+      >
+        <p>
+          Gli impasti prendono forma lentamente attraverso rinfreschi,
+          lavorazioni e lunghe fermentazioni. Ogni passaggio ha il suo
+          tempo, ogni ingrediente ha il suo ruolo, ogni gesto ha la sua
+          importanza.
+        </p>
+        <p>
+          Non ci sono scorciatoie, ma esperienza, sensibilità e tanta
+          pazienza: è il nostro modo di rispettare la materia prima e
+          lasciare che il tempo faccia la sua parte.
+        </p>
+      </VideoSection>
+
+      <Gallery
+        images={[
+          { src: "/images/panettone-cioccolato-camino-natale.jpg", alt: "Panettone al cioccolato davanti al camino acceso", tall: true },
+          { src: "/images/panettone-glassa-bianca-natale.jpg", alt: "Panettone con glassa bianca e codette tricolore, addobbi natalizi" },
+          { src: "/images/panettone-classico-granella-natale.jpg", alt: "Panettone classico con granella di zucchero e mandorle" },
+          { src: "/images/panettone-selezione-scatola-regalo.jpg", alt: "Selezione di panettoni con confezione regalo Il Forno dell'Angolo" },
         ]}
       />
 
